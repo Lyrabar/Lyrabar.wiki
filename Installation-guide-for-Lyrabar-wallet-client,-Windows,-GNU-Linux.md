@@ -18,10 +18,10 @@ Without quotes and guide markings, for example on 64bit system, `"strings /usr/l
 If you are having at least GLIBCXX ver. 3.4.20, the wallet runs on first try, otherwise it returns a error.
 
 Go to home folder, create a directory, unpack tarball package and run:
-`cd ~/
-mkdir -p lyrabar
-cd lyrabar
-tar -xvf lyrabar-0.9.1-(arch).tar
-./lyrabar-qt (or daemon lyrabard)`
+`cd ~/`<br>
+`mkdir -p lyrabar`<br>
+`cd lyrabar`<br>
+`tar -xvf lyrabar-0.9.1-(arch).tar`<br>
+`./lyrabar-qt (or daemon lyrabard)`<br>
 
 Wallet can be run from graphical side with executing the Lyrabar-qt (with terminal or terminal background) or launched from terminal by issuing a command "./lyrabar-qt" in directory where binaries is extracted in.
