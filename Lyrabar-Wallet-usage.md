@@ -1,5 +1,14 @@
 # Guide running the Lyrabar client
 
+Note for GNU/Linux users! OS based on Unix needs and wants use of UPPERCASE letters starting for a directory or a file name if there is UPPERCASE letters used!
+For example, `./Lyrabar-Qt` is not same as `./lyrabar-qt` or `./Lyrabar-qt`. Double check your typing when issuing commands!
+
+## Use of the Lyrabar graphical client
+
+On Windows, run the wallet by double-clicking `lyrabar-qt.exe`<br>
+
+On Linux, run the wallet by executing a command `./lyrabar-qt`<br>
+
 ## Use of the Lyrabar daemon
 
 On Windows, run the executable called `lyrabard.exe` in a command line system shell from the directory you extracted the wallet to. (Windows button + R key, type `cmd` and hit enter or from start menu choose `Run...`)
