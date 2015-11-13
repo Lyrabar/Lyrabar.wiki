@@ -3,7 +3,7 @@
 If you want a precompiled wallet binaries, download latest binaries for your system from:
 `https://github.com/Lyrabar/Lyrabar/releases/`
 
-If using Windows, get Lyrabar-0.9.1-win32.rar, unpack with WinRAR anywhere you want and run it.
+If using Windows, get `lyrabar-0.9.1-win32.rar`, unpack with WinRAR anywhere you want and run it.
 
 If using Linux, choose one of the releases for your arch (i386, amd64) if want precompiled binaries.
 
@@ -25,4 +25,4 @@ Go to home folder, create a directory, unpack tarball package and run:<br>
 `tar -xvf lyrabar-0.9.1-(arch).tar`<br>
 `./lyrabar-qt (or daemon lyrabard)`<br>
 
-Wallet can be run from graphical side with executing the Lyrabar-qt (with terminal or terminal background) or launched from terminal by issuing a command "./lyrabar-qt" in directory where binaries is extracted in.
+Wallet can be run from graphical side with executing the Lyrabar-qt (with terminal or terminal background) or launched from terminal by issuing a command `./lyrabar-qt` in directory where binaries is extracted in.
