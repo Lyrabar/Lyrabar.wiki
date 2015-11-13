@@ -34,7 +34,15 @@ The configuration file for a daemon needs to include:<br>
 `listen=1` daemon listens for peers<br>
 `gen=0` disable in-wallet cpuminer as its not efficient, `gen=1` enables it<br>
 `rpcallowip=192.168.*.*` Used for solo mining, allow miner connections to wallet from a IP (or ip range)<br>
-`rpcconnect=192.168.*.*` Used for solo mining, connect to miners in defined IP (or IP range)<br>
+`rpcconnect=192.168.*.*` Used for solo mining, connect to miner software in defined IP (or IP range)<br>
+
+Also many different miners from whole range can be connected to the wallet without or with a proxy.
+
+Note for solo miners!
+Lyrabar uses <b>Getwork</b> for fetching blocks. This wallet is not running <b>GBT (GetBlockTemplate)</b>, connecting with stratum protocol does not work. All the miners must be connected with http protocol.<br>
+For Intel OpenCL GPUs or AMD 5xxx+ GPUs, djm34's sgminer fork is working with getwork (tested this).
+If this is not possible because many newew miner softwares does not support getwork at all, use of a mining proxy with a getwork connection to the wallet is advised. I recommend Slush's Python Stratum proxy or the one with graphical interface written in Java.<br>
+Many miners can be connected to the proxy with stratum+tcp while proxy is connected to wallet as getwork. See the mining proxy configuration for details.
 
 That's all, save and run the wallet again.
 Now the configuration is enabled at wallet initialization (startup).
