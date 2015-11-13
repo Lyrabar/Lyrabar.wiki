@@ -33,16 +33,21 @@ The configuration file for a daemon needs to include:<br>
 `server=1` this makes daemon listen for commands<br>
 `listen=1` daemon listens for peers<br>
 `gen=0` disable in-wallet cpuminer as its not efficient, `gen=1` enables it<br>
-`rpcallowip=192.168.*.*` Used for solo mining, allow miner connections to wallet from a IP (or ip range)<br>
+`rpcallowip=192.168.*.*` Used for solo mining, allow connections to wallet from a IP (or ip range)<br>
 `rpcconnect=192.168.*.*` Used for solo mining, connect to miner software in defined IP (or IP range)<br>
 
 Also many different miners from whole range can be connected to the wallet without or with a proxy.
 
 Note for solo miners!
 Lyrabar uses <b>Getwork</b> for fetching blocks. This wallet is not running <b>GBT (GetBlockTemplate)</b>, connecting with stratum protocol does not work. All the miners must be connected with http protocol.<br>
-For Intel OpenCL GPUs or AMD 5xxx+ GPUs, djm34's sgminer fork is working with getwork (tested this).
-If this is not possible because many newew miner softwares does not support getwork at all, use of a mining proxy with a getwork connection to the wallet is advised. I recommend Slush's Python Stratum proxy or the one with graphical interface written in Java.<br>
-Many miners can be connected to the proxy with stratum+tcp while proxy is connected to wallet as getwork. See the mining proxy configuration for details.
+For Intel OpenCL GPUs or AMD 5xxx+ GPUs, djm34's sgminer fork is working with getwork (tested this).<br>
+For NVIDIA ccminer its advised to use a proxy, <b>--no-gbt</b> is reportedly not working.<br>
+If a connection is not possible because many newew miner softwares does not support getwork at all, use of a mining proxy with a getwork connection to the wallet is advised. I recommend Slush's Python Stratum proxy or the one with graphical interface written in Java.<br>
+Many miners can be connected to the proxy with stratum+tcp while proxy is connected to wallet as getwork. See the mining proxy configuration for details.<br>
+### Starting solo mining
+Make sure the wallet is fully synchronized. Check match for latest block height from the block explorer.<br>
+Point miner(s) to the defined wallet IP address, make sure miner IP is allowed on `rpcconnect=` IP.<br>
+Use earlier defined `rpcuser` as username for the pool, `rpcpassword` as pool password.<br>
 
-That's all, save and run the wallet again.
+That's all about the simple configuration file, save and run the wallet again.
 Now the configuration is enabled at wallet initialization (startup).
