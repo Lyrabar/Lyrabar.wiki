@@ -9,7 +9,7 @@ For example, `./Lyrabar-Qt` is not same as `./lyrabar-qt` or `./Lyrabar-qt`. Dou
 
 On Windows, run the wallet by double-clicking `lyrabar-qt.exe`<br>
 
-On Linux, run the wallet by executing a command `./lyrabar-qt`<br> or right click and `Open in background terminal` or similar.
+On Linux, run the wallet by double-clicking `lyrabar-qt`<br>. If this does not work or seem to do anything, right click and `Open in background terminal` or similar. Otherwise run the wallet by issuing a terminal command `./lyrabar-qt` on wallet directory.
 
 ## Use of the Lyrabar daemon
 
