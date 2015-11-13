@@ -5,9 +5,11 @@ For example, `./Lyrabar-Qt` is not same as `./lyrabar-qt` or `./Lyrabar-qt`. Dou
 
 ## Use of the Lyrabar graphical client
 
+(Type in the directory wallet is extracted on to)
+
 On Windows, run the wallet by double-clicking `lyrabar-qt.exe`<br>
 
-On Linux, run the wallet by executing a command `./lyrabar-qt`<br>
+On Linux, run the wallet by executing a command `./lyrabar-qt`<br> or right click and `Open in background terminal` or similar.
 
 ## Use of the Lyrabar daemon
 
